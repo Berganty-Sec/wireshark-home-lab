@@ -21,19 +21,19 @@ reach, and what can DNS alone tell us about it?**
 
 ## Method
 
-1. Captured traffic while opening google.com, facebook.com and github.com in a browser.
+1. Captured traffic while opening www.google.com, facebook.com and github.com in a browser.
 2. Filtered the capture down to DNS.
 3. Read each query/response pair (`A` for IPv4, `AAAA` for IPv6).
 4. Used **Statistics → Endpoints** and **Statistics → Protocol Hierarchy** to see who talked and over which protocols.
 
 ## Findings
 
-### google.com
+### www.google.com
 
-![DNS lookups for google.com](screenshots/01-dns-google.png)
+![DNS lookups for www.google.com](screenshots/01-dns-google.png)
 
 - `A` → `172.217.29.36`; `AAAA` → `2800:3f0:4001:81a::2004`.
-- The same `A` query was sent twice (IDs `0x3f66` and `0xcccc9`), which is normal
+- The same `A` query was sent twice (IDs `0x3f66` and `0xccc9`), which is normal
   client retry or parallel-lookup behavior.
 
 ### facebook.com
